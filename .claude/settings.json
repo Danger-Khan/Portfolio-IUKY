@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Write-Output *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Start-Sleep *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(Get-Content *)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(Get-CimInstance Win32_Process*)"
+    ]
+  }
+}
