@@ -1,52 +1,94 @@
-# [SYSTEM_LOG]: INDUSTRIAL_PORTFOLIO_V2
-**Operator:** Engr. Imaad Ullah Khan Yameen  
-**Link:** [https://danger-khan.github.io/Portfolio-IUKY/](https://danger-khan.github.io/Portfolio-IUKY/)
+# Imaad Ullah Khan Yameen · Engineering Portfolio
 
-## 🛠️ TECHNICAL_SPECIFICATIONS
-A single-page engineering site — every category lives as an expand-in-place
-card group under **Projects** (AI, GIS, Mechanical, Creative) or **Hobbies**
-(Programming, DIY, E-Games) on `index.html` itself, rather than as separate
-standalone portfolio pages. Real, working functionality throughout, not
-static mockups: an offline-first AI/ML lab (regression, image processing,
-NLP, a resume/CV/cover-letter builder in six formats including ATS,
-Europass and Japanese rirekisho), an in-browser CAD/CAM/CAE STL/G-code
-viewer, an embedded systems showcase, GIS work, a 12-language programming
-archive, a gaming card list with real player IDs, a Three.js creative/3D
-space, and an honest build log of using Claude Code on the site itself
-(linked from the footer).
+[![Live site](https://img.shields.io/badge/live-danger--khan.github.io%2FPortfolio--IUKY-f97316)](https://danger-khan.github.io/Portfolio-IUKY/)
+[![Site check](https://github.com/Danger-Khan/Portfolio-IUKY/actions/workflows/check.yml/badge.svg)](https://github.com/Danger-Khan/Portfolio-IUKY/actions/workflows/check.yml)
+[![Static site](https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20vanilla%20JS-334155)](#how-it-is-built)
 
-All of that category's own assets live under `Assets/Projects/` and
-`Assets/Hobbies/` — see each group's cards on the live site for the exact
-paths.
+Personal portfolio of **Engr. Imaad Ullah Khan Yameen**, industrial engineer from
+Peshawar, Pakistan (BS Industrial Engineering, UET Peshawar, CGPA 3.75/4.00). It covers
+quality and manufacturing work, GIS and remote sensing, CAD/CAM, and applied AI, with
+working tools rather than screenshots.
 
-The AI/ML lab alone bundles several small, genuinely-trained models rather
-than calling out to an API: from-scratch linear/polynomial/neural-net
-regression, k-means color extraction, lexicon-based sentiment analysis, a
-nearest-neighbor OCR classifier reading a hand-built bitmap font, a
-grammar-tagging "Slicer" with its own word-class lexicons, and a tiny
-coordinate MLP trained live in the browser via hand-written backpropagation.
+**Live site:** https://danger-khan.github.io/Portfolio-IUKY/
 
-### 🏗️ CORE_STACK
-- **Frontend:** Hand-written HTML5 / CSS3 across most pages, Tailwind CSS on the hub and a few standalone tools
-- **Logic:** Vanilla JavaScript (ES6+) — regression engines, k-means color extraction, sentiment analysis, a coordinate-MLP image generator, nearest-neighbor OCR, and more, all built from scratch with zero external ML libraries
-- **3D:** Three.js (CAD/CAM/CAE STL viewer, the Creative/3D world)
-- **Companion tooling:** Python (CLI mirrors of nearly every browser tool — `Printer.py`, `backend.py`, `slicer_cli.py`, `editor_cli.py`, `generator_cli.py`, and more) and Perl (`extractor.pl`, a second independent OCR implementation), so the core logic is verifiable outside the browser too
-- **Deployment:** GitHub Pages, static — no build step
+[![The portfolio home page](.github/preview.jpg)](https://danger-khan.github.io/Portfolio-IUKY/)
 
-### 📊 OPERATIONAL_METRICS
-- **Academic:** 3.75/4.00 CGPA (UET Peshawar)
-- **Quality:** Six Sigma Yellow Belt & ISO 9001:2015 Compliant
-- **Automation:** NVIDIA Deep Learning Institute Certified
+## What is on the site
 
----
+Everything sits on one page, `index.html`, as groups of cards that expand in place.
 
-## 📁 DOCUMENT_ARCHIVE
-The following are accessible via the live dashboard:
-1. **[Resume / CV](./Assets/resume/cv.html)** — education, credentials & full work history, including all 67 verified certifications
-2. **[ATS Resume](./Assets/resume/ATS_Resume.html)** — A4, single-column, no vertical bars, formatted to pass applicant-tracking parsers
-3. **[FYDP — UAV Inventory Automation](./Assets/vid/index.html)** — the Final Year Design Project dashboard (3rd Position Awarded)
+| Section | What it holds |
+| --- | --- |
+| Experience | Work and leadership history (PCSIR, SK Engineering, FYDP and design-team roles) |
+| Credentials | Certifications, with the full list in the [CV](./Assets/resume/cv.html) |
+| **AI Projects** | Forecasting Lab, Image Lab, NLP Lab, Resume & CV Builder. All run in the browser with no upload |
+| **GIS Projects** | KP Marble Slurry Risk Portal, land surface temperature, Peshawar multi-hazard, land use / land cover, population and regression maps |
+| **Mechanical Projects** | Pen plotter, filament recycler and gate, injection mould design, DfAM specimens, Slicer Lab, CAM output, component gallery |
+| **Creative Projects** | Interactive 3D world, isometric portfolio room, [Dreamforge image generator](https://perchance.org/dangerkhan-dreamforge), graphic and motion design |
+| Programming | Jhagra Atelier Ledger (ERP), Horizon 2026 calendar, Py Compiler, Web Games Arcade, 12 languages with a page each |
+| DIY | ESP32 Station, automation controller, IoT monitoring unit |
+| E-Games | Games played, with player IDs |
+| Feedback | A visitor feedback form stored in the visitor's own browser |
 
-## 📟 CONTACT_ACCESS
-- **LinkedIn:** [Imaad Ullah Khan Yameen](https://www.linkedin.com/in/imaad-ullah-khan-yameen/)
-- **Email:** yameenimaad@gmail.com
-- **Status:** `[READY_FOR_DEPLOYMENT]`
+Documents:
+
+- [Resume / CV](./Assets/resume/cv.html): education, credentials and full work history
+- [ATS resume](./Assets/resume/ATS_Resume.html): single-column A4 for applicant tracking systems
+- [FYDP: UAV inventory automation](./Assets/vid/index.html): final-year design project dashboard (3rd position)
+- [Claude Code build log](./Assets/Claude%20Code/index.html): how parts of this site were built with an AI coding tool, mistakes included
+
+## How it is built
+
+- **Pages:** hand-written HTML and CSS; Tailwind on the main page and a few tools
+- **Logic:** vanilla JavaScript. The AI labs are written from scratch with no ML libraries:
+  linear, polynomial and neural-network regression, k-means colour extraction,
+  lexicon sentiment analysis, a nearest-neighbour OCR reading a hand-built bitmap font,
+  a grammar-tagging "Slicer", and a small coordinate MLP trained in the browser
+- **3D:** Three.js (STL / G-code viewer, 3D world) and React with Three.js (isometric room)
+- **Companion tools:** Python command-line versions of most browser tools, and a second OCR in Perl,
+  so the logic can be checked outside the browser
+- **Hosting:** GitHub Pages, served as is with no build step. Fonts, icons and libraries are bundled
+  under `Assets/vendor` and `Assets/node_modules`, so the site does not depend on a CDN
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `index.html` | The site |
+| `Assets/Projects/` | AI, GIS, Mechanical and Creative project files and tools |
+| `Assets/Hobbies/` | Programming, DIY and E-Games content |
+| `Assets/resume/`, `Assets/PDF Files/`, `Assets/Certifications/` | CV, resume, portfolio PDF and certificates |
+| `Assets/vendor/`, `Assets/node_modules/` | Bundled third-party libraries (Tailwind, Font Awesome, Three.js, React) |
+| `Validation & Testing/` | PowerShell checks for pages, links, games and keyboard access |
+| `.github/` | Link check that runs on every pull request, issue and PR templates |
+| `index.py`, `index.js`, `Index.php`, `index.c++`, `index.sql`, `Index.css` | The same small entry banner written in six languages, each reading the live `index.html` |
+
+## Running it locally
+
+```bash
+git clone https://github.com/Danger-Khan/Portfolio-IUKY.git
+cd Portfolio-IUKY
+python -m http.server 8000
+# open http://localhost:8000/
+```
+
+Check the links before pushing a change:
+
+```bash
+python .github/scripts/check_links.py index.html
+```
+
+On Windows, the fuller checks are in `Validation & Testing/` (`validate.ps1`, `index_test.ps1`,
+`interaction_test.ps1`, `games_test.ps1`).
+
+## Policies
+
+[Site policy](POLICY.md) · [Accessibility](ACCESSIBILITY.md) · [Security](SECURITY.md) ·
+[Contributing](CONTRIBUTING.md) · [Licence](LICENSE)
+
+## Contact
+
+- LinkedIn: [Imaad Ullah Khan Yameen](https://www.linkedin.com/in/imaad-ullah-khan-yameen/)
+- Email: yameenimaad@gmail.com
+
+© 2026 Imaad Ullah Khan Yameen. All rights reserved; see [LICENSE](LICENSE).

@@ -36,3 +36,6 @@ Assets/Projects/Creative/Outside/stylized_nature_pack_vol-1__3d_tree.glb
 # now in that folder are all well under the limit), so this entry is kept
 # only as a guard in case a file of that name reappears there.
 Assets/Projects/GIS/Task#1/Task#1.pdf
+
+# Local Claude Code session lock (machine-specific, changes every session).
+.claude/*.lock

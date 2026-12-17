@@ -1,0 +1,24 @@
+name: Bug report
+description: A broken link, a lab giving a wrong result, a game that crashes, or a layout problem.
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address or file of the page with the problem.
+      placeholder: https://danger-khan.github.io/Portfolio-IUKY/Assets/Projects/AI/Forecast%20Models/Lab.html
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Steps to reproduce, what you expected, and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 131 on Android 15
