@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: https://github.com/Danger-Khan/Portfolio-IUKY/blob/main/SECURITY.md
+    about: Please report security problems privately, as SECURITY.md describes.
+  - name: Work or collaboration enquiry
+    url: https://www.linkedin.com/in/imaad-ullah-khan-yameen/
+    about: Get in touch on LinkedIn or by email (yameenimaad@gmail.com).
